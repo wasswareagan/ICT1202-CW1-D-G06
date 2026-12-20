@@ -1,0 +1,1 @@
+A screenshot of the program for every row of the test-data sheet, and each member's personal test row. Who: the testers, and every member for their personal row. Examples: row0.png ... row9.png, row3_Nakato.png

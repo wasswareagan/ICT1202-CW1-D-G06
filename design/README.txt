@@ -1,0 +1,1 @@
+The pseudocode and the flowchart for the whole program. Who: the pseudocode writers and the flowchart designers. Examples: pseudocode.txt, flowchart.pdf
