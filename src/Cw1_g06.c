@@ -1,0 +1,52 @@
+#include <stdio.h>
+
+int main(void)
+{
+    //introduction
+    printf("CASE 31: EVENT AND VENUE HIRE\n");
+    printf("CLIENT: SMALL EVENTS COMPANY\n");
+    printf("GROUP 6\n");
+    printf("============================\n");
+    
+    //Constants
+    #define RATE_BAND_1 300000      // UGX for 1 to 50 guests
+    #define RATE_BAND_2 650000      // UGX for 51 to 150 guests
+    #define RATE_BAND_3 1200000     // UGX for 151 to 300 guests
+    #define RATE_BAND_4 2000000 
+    #define WEEKEND_PREMIUM_RATE 0.25 // 25% surcharge for Saturday/Sunday
+    #define MIN_GUESTS 1
+    #define MAX_GUESTS 1000
+    
+    //Declare Variables
+    int guests;
+    int isWeekend;
+    int hallHire;
+    int weekendPremium;
+    int totalCost;
+
+    //Number of guests
+    printf("Enter number of guests (1 to 1000):");
+    scanf("%d",&guests);
+
+    // Weekend booking
+    printf("Is this a weekend booking (1 = yes, 0 = no):");
+    scanf("%d",&isWeekend);
+
+    //Process: Determine Base Hall Hire by Guest Band
+    if (guests >= 1 && guests <= 50)
+    {
+        hallHire = RATE_BAND_1;
+    } else if (guests >= 51 && guests <= 150)
+    {
+        hallHire = RATE_BAND_2;
+    } else if (guests >= 151 && guests <= 300)
+    {
+        hallHire = RATE_BAND_3;
+    } else
+    {
+        hallHire = RATE_BAND_4;
+    }
+
+   
+    return 0;
+}
