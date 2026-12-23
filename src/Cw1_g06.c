@@ -1,5 +1,14 @@
 #include <stdio.h>
 
+//Constants
+#define RATE_BAND_1 300000      // UGX for 1 to 50 guests
+#define RATE_BAND_2 650000      // UGX for 51 to 150 guests
+#define RATE_BAND_3 1200000     // UGX for 151 to 300 guests
+#define RATE_BAND_4 2000000 
+#define WEEKEND_PREMIUM_RATE 0.25 // 25% surcharge for Saturday/Sunday
+#define MIN_GUESTS 1
+#define MAX_GUESTS 1000
+
 int main(void)
 {
     //introduction
@@ -8,14 +17,6 @@ int main(void)
     printf("GROUP 6\n");
     printf("============================\n");
     
-    //Constants
-    #define RATE_BAND_1 300000      // UGX for 1 to 50 guests
-    #define RATE_BAND_2 650000      // UGX for 51 to 150 guests
-    #define RATE_BAND_3 1200000     // UGX for 151 to 300 guests
-    #define RATE_BAND_4 2000000 
-    #define WEEKEND_PREMIUM_RATE 0.25 // 25% surcharge for Saturday/Sunday
-    #define MIN_GUESTS 1
-    #define MAX_GUESTS 1000
     
     //Declare Variables
     int guests;
@@ -47,6 +48,15 @@ int main(void)
         hallHire = RATE_BAND_4;
     }
 
-   
+     //Process: Calculate Weekend Premium
+    if (isWeekend == 1)
+    {
+        weekendPremium = hallHire * WEEKEND_PREMIUM_RATE;
+    } else
+    {
+        weekendPremium = 0;
+    }
+
+    
     return 0;
 }
