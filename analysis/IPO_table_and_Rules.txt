@@ -1,0 +1,42 @@
+CASE 31, VERSION A: EVENT AND VENUE HIRE
+
+IPO table, named constants and rules
+1.Rates and limits(named constants)
+
+Constant name	        Item/band	        value	        How it is used
+RATE_BAND_1	        1 to 50 guests	        UGX  300,000	Base hall hire for guest band 1
+RATE_BAND_2		51 to 150 guests	UGX 650,000	Base hall hire for guest band 2
+RATE_BAND_3		151 to 300 guests	UGX 1,200,000	Base hall hire for guest band 3
+RATE_BAND_4		301 to 1000 guests	UGX 2,000,000	Base hall hire for guest band 4
+WEEKEND_PREMIUM_RATE	Weekend premium	25% (0.25)		Applied to hall hire for Saturday or Sunday bookings (1 = yes, No = 0)
+
+Input-Process-Output (IPO) table
+
+INPUT		
+1.Number of guests
+>Valid integer from 1 to 1000
+2.Weekend booking
+>Valid: 1 (yes) or 0 (no)
+
+PROCESS
+>Prompt for and read number of guests
+>Validate that guests is an integer between 1 to 1000, reject any other value as “impossible input” and stop
+>If number of guests is >= 1 and number of guests is <= 50, hall hire is = UGX 300,000
+>Else if number of guests is >= 51 and number of guests is <= 150, hall hire is = UGX 650,000 
+>Else if number of guests is >= 151 and number of guests is <= 300, hall hire is = UGX 1,200,000 
+>Else if number of guests is >= 301 and number of guests is <= 1000, hall hire is = UGX 2,000,000 
+>Prompt for and read weekend booking
+>Validate if weekend booking is either 1 or 0 ,reject other values as “impossible input” and stop 
+>If weekend booking = 1 calculate weekend premium = 0.25 * hall hire; else weekend premium = 0
+>Calculate total =  hall_hire + weekend_premium 
+
+OUTPUT
+>Hall hire displayed UGX rate for the selected guest band
+>Weekend premium displayed  
+>Total venue hire cost final payable amount in UGX
+>Error message (if input is invalid)
+>Display hall_hire, weekend_premium and total
+
+
+
+
