@@ -57,6 +57,9 @@ int main(void)
         weekendPremium = 0;
     }
 
+    //Calculate total
+    totalCost = hallHire + weekendPremium;
+
     //Errors and outputs
     //Validate guest and weekend input
     if (guests < MIN_GUESTS || guests > MAX_GUESTS && isWeekend  != 0 && isWeekend != 1)
