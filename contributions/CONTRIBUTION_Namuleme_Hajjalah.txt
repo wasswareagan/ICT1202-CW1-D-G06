@@ -1,0 +1,9 @@
+NAME: Namuleme Hajjalah
+Reg number: VU-BSF-2607-1254-DAY
+ROLE: Analyst
+What I contributed on  the coursework
+   - I produced the IPO(Input-Process-Output) table. (analysis/IPO_table_and_Rules.txt)
+   - I assisted in writting the pseudocode
+   - I assisted in preparing the README.txt file
+
+My main commits
