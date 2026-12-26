@@ -7,3 +7,7 @@ What I contributed on  the coursework
    - I assisted in preparing the README.txt file
 
 My main commits
+
+	30a5701 adding my contribution file
+	6f8b539 IPO table
+	b3d2757 add IPO table for version A
