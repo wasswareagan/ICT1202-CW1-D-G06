@@ -1,0 +1,13 @@
+Name:            WASSWA GOBBI REAGAN
+Reg. number:     VU-BCS-2607-5288-DAY
+Role:            GROUP LEADER AND REPOSITORY MANAGER
+What I contributed on: 
+    - Adivised on writing the pseudo code
+    - Assisted on writing the code
+    - Managed the group repository
+
+My main commits
+     5e012f3 Deleting IPO_table_and_rules.docx
+     8081481 Set up folders and stater file
+     76eead4 Set up folders and starter file
+     708544b Initial commit
