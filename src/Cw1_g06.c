@@ -56,11 +56,10 @@ int main(void)
     {
         weekendPremium = 0;
     }
+
+    //Process: Compute Total Venue Hire Cost
+    totalCost = hallHire + weekendPremium;
     
-    //Calculate total
->>>>>>> f9a6a5a74467bef239df2f5a6156f598196515b7
-
-
     //Errors and outputs
     //Validate guest and weekend input
     if (guests < MIN_GUESTS || guests > MAX_GUESTS && isWeekend  != 0 && isWeekend != 1)
