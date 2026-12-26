@@ -39,4 +39,34 @@ OUTPUT
 
 
 
+INPUT RULES
+>The number of guests must be a whole number from 1 to 1000 and reject anything else.
+>Weekend booking must be 1(yes) or 0 (no) then no other values accepted.
+>Invalid inputs is rejected with an error message and nothing is calculated.
+
+HALL HIRE RULES
+Guests	Hall hire (UGX)
+1-50	300,000
+51-150	650,000
+151-300	1,200,000
+301-1000	2,000,000
+
+>Exactly one hall hire band applies to each valid number of guests and the bands don’t overlap
+>The boundary values (50,51,150,151,300,301,1000) each belong to the stated band
+
+WEEKEND PREMIUM RULES
+>If weekend booking = 1(yes-Saturday or Sunday), weekend premium is 25% of the hall hire.
+>If weekend booking = 0(no-Monday through Friday), weekend premium is 0.
+>Weekend premium is based on the hall hire not the number of guests.
+
+TOTAL RULES
+>Total =Hall hire + weekend premium.
+>All amounts are in UGX.
+
+OUTPUT RULES
+>Display the Hall hire, weekend premium, and then Total.
+>If the input is invalid display only the error messages.
+
+
+
 
