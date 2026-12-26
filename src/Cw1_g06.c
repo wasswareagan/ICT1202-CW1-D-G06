@@ -62,7 +62,7 @@ int main(void)
     
     //Errors and outputs
     //Validate guest and weekend input
-    if (guests < MIN_GUESTS || guests > MAX_GUESTS && isWeekend  != 0 && isWeekend != 1)
+    if (isWeekend  != 0 && isWeekend != 1 && guests < MIN_GUESTS || guests > MAX_GUESTS)
     {
         printf("\nError: Number of guests must be between 1 and 1,000.\n");
         printf("Error: Enter 1 for yes or 0 for no.\n");
