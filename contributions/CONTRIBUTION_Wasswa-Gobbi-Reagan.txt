@@ -1,8 +1,9 @@
 Name:            WASSWA GOBBI REAGAN
 Reg. number:     VU-BCS-2607-5288-DAY
 Role:            GROUP LEADER AND REPOSITORY MANAGER
+
 What I contributed on: 
-    - Adivised on writing the pseudo code
+    - Assisted on writing the pseudo code
     - Assisted on writing the code
     - Managed the group repository
 
