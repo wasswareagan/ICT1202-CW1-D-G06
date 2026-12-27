@@ -59,7 +59,7 @@ int main(void)
 
     //Process: Compute Total Venue Hire Cost
     totalCost = hallHire + weekendPremium;
-    
+
     //Errors and outputs
     //Validate guest and weekend input
     if (isWeekend  != 0 && isWeekend != 1 && guests < MIN_GUESTS || guests > MAX_GUESTS)
@@ -82,10 +82,13 @@ int main(void)
     else
     {
         printf("\n--- EVENT AND VENUE HIRE ---\n");
+        //feature 1
+        printf("\nReceipt no: \t DG6%dCW1%dWG6\n", guests, isWeekend);
         printf("Number of Guests: %d\n", guests);
         printf("Weekend Booking: %s\n", isWeekend == 1 ? "Yes" : "No");
         printf("Base Hall Hire: UGX %d\n", hallHire);
         printf("Weekend Premium: UGX %d\n", weekendPremium);
+        printf("------------------------------------\n");
         printf("Total Cost: UGX %d\n", totalCost);
     }
 
