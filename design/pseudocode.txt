@@ -27,3 +27,48 @@ START
     // 3. Input 1: Number of guests (asked first)
     DISPLAY "Enter number of guests (1 to 1000): "
     INPUT guests
+    
+    
+    // 4. Input 2: Weekend booking (asked second)
+    DISPLAY "Is this a weekend booking? (1 = yes, 0 = no): "
+    INPUT isWeekend
+
+    // 5. Process: Determine Base Hall Hire by Guest Band
+    IF guests => 1 & <= 50 THEN
+        hallHire = RATE_BAND_1
+    ELSE IF guests >= 51 & <= 150 THEN
+        hallHire = RATE_BAND_2
+    ELSE IF guests >= 151 & <= 300 THEN
+        hallHire = RATE_BAND_3
+    ELSE 
+        hallHire = RATE_BAND_4
+    ENDIF
+
+    // 6. Process: Calculate Weekend Premium
+    IF isWeekend == 1 THEN
+        weekendPremium = hallHire * WEEKEND_PREMIUM_RATE
+    ELSE 
+        weekendPremium = 0 
+    ENDIF
+
+    // 7. Process: Compute Total Venue Hire Cost
+    totalCost = hallHire + weekendPremium
+
+    // 8. Output Results
+    IF guests is not between 1 - 1000 && isWeekend is not 0 or 1 THEN 
+       DISPLAY "Error:  Number of guests must be a whole number between 1 and 1,000."
+	  DISPLAY "Error:  Enter 1 for yes or 0 for no."
+    ELSE IF guests is not between 1 - 1000 THEN 
+	  DISPLAY "Error: Number of guests must be a whole number between 1 and 1,000."
+    ELSE IF isWeekend is not 0 or 1 THEN
+       DISPLAY "Error: Enter 1 for yes or 0 for no."
+    ELSE 
+       DISPLAY "--- Venue Hire Quote ---"
+       DISPLAY Number of Guests
+       DISPLAY Weekend Booking
+       DISPLAY Base Hall Hire 
+       DISPLAY Weekend Premium 
+       DISPLAY Total Cost    
+    END IF
+
+STOP
