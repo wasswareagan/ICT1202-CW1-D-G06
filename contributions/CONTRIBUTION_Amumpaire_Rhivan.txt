@@ -1,0 +1,13 @@
+NAME: Amumpaire Rhivan
+Reg number: VU-BSF-2607-3905-DAY
+ROLE: Pseudocode Writer
+
+What I contributed on the coursework
+   - I drafted part of the pseudocode for Case 31: Event & Venue Hire (design/pseudocode.txt)
+   - I defined the named constants (venue rate bands and weekend premium) and variables
+   - I wrote the input section for the number of guests with validation range (1 to 1000)
+   - I am working with my teammate to complete the remaining pseudocode sections
+
+My main commits
+
+	6501777 Add pseudocode to design folder
