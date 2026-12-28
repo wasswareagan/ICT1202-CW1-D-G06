@@ -1,0 +1,10 @@
+NAME:	    Kiganda Peter
+REG NUMBER: VU-BBC2607-5518-DAY
+ROLE:	    Pseudocode Writer
+
+MY CONTRIBUTIONS TO THE COURSEWORK
+I produced the Pseudocode for course work case 31
+
+MY MAIN COMMITS:
+df7d2fd adding pseudocode
+9527431  adding my test screen shot
