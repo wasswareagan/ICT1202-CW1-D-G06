@@ -90,14 +90,14 @@ int main(void)
     {
         printf("\n--- EVENT AND VENUE HIRE ---\n");
         //feature 1
-        printf("\nReceipt no: \t DG6%dCW1%dWG6\n", guests, isWeekend);
-        printf("Booking date is:%d/%d/%d\n",day,month,year);
+        printf("\nReceipt no: \t  DG6%dCW1%dWG6\n", guests, isWeekend);
+        printf("Booking date is:  %d/%d/%d\n",day,month,year);
         printf("Number of Guests: %d\n", guests);
-        printf("Weekend Booking: %s\n", isWeekend == 1 ? "Yes" : "No");
-        printf("Base Hall Hire: UGX %d\n", hallHire);
-        printf("Weekend Premium: UGX %d\n", weekendPremium);
+        printf("Weekend Booking:  %s\n", isWeekend == 1 ? "Yes" : "No");
+        printf("Base Hall Hire:   UGX %d\n", hallHire);
+        printf("Weekend Premium:  UGX %d\n", weekendPremium);
         printf("------------------------------------\n");
-        printf("Total Cost: UGX %d\n", totalCost);
+        printf("Total Cost:       UGX %d\n", totalCost);
     }
 
 
