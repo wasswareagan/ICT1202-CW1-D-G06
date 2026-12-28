@@ -4,6 +4,7 @@ ROLE:	    Analyst
 
 MY CONTRIBUTIONS TO THE COURSEWORK
 I produced the List of rules governing Case 31, Version A:Event and Venue Hire.
+I assisted in the testing the code
 
 MY MAIN COMMITS:
 264cbcc Adding screenshot of my test row
