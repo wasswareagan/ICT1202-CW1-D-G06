@@ -1,0 +1,17 @@
+Name:            KATABIRA DERRICK TEEFE
+Reg. number:     VU-BSF-2607-3182-DAY
+Role:            GROUP CODER
+
+What I contributed on: 
+    - Assisted on designing the flowchart
+    - Assisted on writing the code
+
+My main commits
+     	65a3168 (HEAD -> main) fixing the output aligniment
+	df7ee3c Added the date feature
+	4fe2474 fixing the error conditioning bug
+	02ec352 fixing the total venue hire conflict
+	a1e085d fixed the totalCost Calculation
+	43e53bf removing unnecessary files
+	348bdd5 added the final part, and shifted the constants out of main
+	e59bdf8 built up to part 6 according to the pseudocode
