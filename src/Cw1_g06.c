@@ -25,6 +25,13 @@ int main(void)
     int weekendPremium;
     int totalCost;
 
+    //date variables
+    int day,month,year;
+
+    //Adding a date ie 2/06/26
+    printf("\nEnter booking date (DD MM YYYY):");
+    scanf("%d %d %d",&day,&month,&year);
+
     //Number of guests
     printf("\nEnter number of guests (1 to 1000): ");
     scanf("%d",&guests);
@@ -84,6 +91,7 @@ int main(void)
         printf("\n--- EVENT AND VENUE HIRE ---\n");
         //feature 1
         printf("\nReceipt no: \t DG6%dCW1%dWG6\n", guests, isWeekend);
+        printf("Booking date is:%d/%d/%d\n",day,month,year);
         printf("Number of Guests: %d\n", guests);
         printf("Weekend Booking: %s\n", isWeekend == 1 ? "Yes" : "No");
         printf("Base Hall Hire: UGX %d\n", hallHire);
