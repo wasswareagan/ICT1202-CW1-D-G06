@@ -1,0 +1,10 @@
+NAME:	    Moses Opio
+REG NUMBER: VU-BSF-2607-3319-DAY
+ROLE:	    Analyst
+
+MY CONTRIBUTIONS TO THE COURSEWORK
+I produced the List of rules governing Case 31, Version A:Event and Venue Hire.
+
+MY MAIN COMMITS:
+8258001 Adding Rules
+821bde3 Adding Rules to Version A
