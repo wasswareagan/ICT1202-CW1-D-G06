@@ -1,0 +1,16 @@
+CONTRIBUTION STATEMENT
+
+Name:       Annah Asasirabo
+Reg number: VU-BSF-2607-5106-DAY
+Role:       CODER
+
+What I contributed on:
+     -Assisted on  writing the code
+     -Assisted on preparing the design decisions txt file
+
+My main commits
+
+26aa66c Added Anna-row screenshot
+b32e9d8 Added a feature on the code
+6bb2bc3 adding errors and output
+
