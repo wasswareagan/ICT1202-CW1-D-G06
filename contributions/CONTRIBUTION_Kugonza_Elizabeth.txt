@@ -1,5 +1,5 @@
 NAME:	    KUGONZA ELIZABETH
-REG NUMBER: VU-BSF-2607-3319-DAY
+REG NUMBER: VU-BCD-2607-3178-DAY
 ROLE:	    Documenter
 
 MY CONTRIBUTIONS TO THE COURSEWORK
@@ -7,3 +7,6 @@ I assisted in preparing the DESIGN_DECISION.txt file for  Case 31, Version A
 I assisted in the testing the code
 
 MY MAIN COMMITS:
+	1922bfb  Adding my contribution file
+	b3fce20 Adding the DESIGN_DECISION file
+	fd1adb9 Adding my  test row screenshot
