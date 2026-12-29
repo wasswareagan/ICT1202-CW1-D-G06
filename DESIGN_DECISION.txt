@@ -1,0 +1,22 @@
+DESIGN DECISIONS 
+CASE 31: EVENT AND VENUE HIRE
+CLIENT: SMALL EVENTS COMPANY
+GROUP: 6
+
+1. Introduction
+
+This document outlines the key design decisions made by the group during the development of the Event and Venue Hire program. The decisions were guided by the case study requirements, the need for accuracy and simplicity, and the client’s needs. It also highlights the programming approaches and additional features introduced by the group beyond the basic requirements, explaining the reasons behind these choices and their suitability for the program.
+
+
+
+2. Design Decisions and Justifications
+
+**Use of Named Constants
+Named constants were used for hall hire rates, guest limits and the weekend premium. This improves readability, consistency and makes the program easier to maintain.
+
+**Input Validation
+The group included validation to ensure that guest numbers fall between 1 and 1000 and that weekend booking responses are either 1 or 0. This prevents invalid information from being used in calculations.
+
+**Use of Integer Data Types
+The group used the int data type for values such as the number of guests, receipt number and data components. This was appropriate because these values are represented as whole numbers.
+
