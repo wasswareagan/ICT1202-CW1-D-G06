@@ -1,0 +1,12 @@
+NAME: BARAA ALAMIN 
+Reg number: VU-BCD-2607-4395-DAY
+ROLE: Tester
+What I contributed on  the coursework
+   I tested the code with rows 0,3 and 7 
+
+My main commits 
+52152f1 adding screenshots my test rows
+b6ad7ce adding screenshot my row
+ 
+
+
