@@ -1,0 +1,12 @@
+NAME:	    KAMASHAZI JANE
+REG NUMBER: VU-BBC-2607-5571-DAY
+ROLE:	    Documenter
+
+MY CONTRIBUTIONS TO THE COURSEWORK
+I assisted in preparing the DESIGN_DECISION.txt file for  Case 31, Version A
+I assisted in the testing the code
+
+MY MAIN COMMITS:
+
+	5ddeb4c Adding Design Decision File
+	ef25737 Adding test row screenshot
