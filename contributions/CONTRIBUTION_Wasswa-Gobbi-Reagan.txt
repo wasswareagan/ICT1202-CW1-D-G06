@@ -8,10 +8,9 @@ What I contributed on:
     - Managed the group repository
 
 My main commits
-     	02c5f5b Remove Cw1_go6
+     	ef42747 Adding Wasswa's test row screenshot
      	1f86b09 Adding Wasswa's Contribution file
      	f9a6a5a Adding totalCost
-		5e012f3 Deleting IPO_table_and_rules.docx
-		8081481 Set up folders and stater file
-		76eead4 Set up folders and starter file
+	8081481 Set up folders and stater file
+	76eead4 Set up folders and starter file
 	
