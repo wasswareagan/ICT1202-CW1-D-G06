@@ -1,4 +1,4 @@
- REPOSITORY: https://github.com/wasswareagan/ICT1202-CW1-D-G06.git
+ REPOSITORY: https://github.com/wasswareagan/ICT1202-CW1-D-G06
 FINAL TAG: cw1-final
 COMMIT ID: 
 
