@@ -1,0 +1,19 @@
+NAME: ATUGONZA MARGRET JOVIA
+REG NUMBER: VU-BSF-2607-1991-DAY
+ROLE: DOCUMENTER
+
+
+MY CONTRIBUTIONS TO THE COURSE WORK
+  Created the README.md files
+
+
+My main commits
+
+8860d51 Add README file
+2447878 Add README file
+83d9067 Add Margret_Jovia picture
+c16cd6f Margret Jovia picture
+
+
+
+   
