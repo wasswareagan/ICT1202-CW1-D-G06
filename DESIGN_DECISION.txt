@@ -20,3 +20,20 @@ The group included validation to ensure that guest numbers fall between 1 and 10
 **Use of Integer Data Types
 The group used the int data type for values such as the number of guests, receipt number and data components. This was appropriate because these values are represented as whole numbers.
 
+**Use of the if-else-if ladder
+The if-else-if ladder was used to determine the correct hall hire charge based on the guest categories. This makes it easier to test multiple conditions and ensures that the appropriate rate is selected.
+
+**Use of the Ternary(Conditional) Operator
+The group used the ternary operator to determine and display the weekend booking status as "yes" or "no" within a single output statement. This was chosen as a shorter and more concise alternative to a traditional if-else statement, reducing unnecessary lines of code while maintaining the same functionality.
+
+**Use of Relational Operators
+Relational operators such as >=, <= and == were used to compare input values against the required conditions. They help check guest ranges, validate booking responses and handle boundary values accurately.
+
+**Additional Booking Features
+The group added a receipt number and booking date feature. The receipt number helps identify booking records, while the date provides additional information about when a booking was made.
+
+
+3. Conclusion
+
+The selected design decisions ensure that the program follows the client’s requirements while providing accurate calculations, reliable input handling and useful booking information.
+
