@@ -1,7 +1,4 @@
-<<<<<<< HEAD
 
-
-=======
  REPOSITORY: https://github.com/wasswareagan/ICT1202-CW1-D-G06
 FINAL TAG: cw1-final
 COMMIT ID: 
@@ -34,4 +31,4 @@ HOW TO COMPILE AND RUN THE CODE
 	-Open the program in code::blocks
 	-Click the Build tab in the top bar 
 	-Then click on the "Build and Run" option
->>>>>>> e087e3de44485dcbafc959592e061832acca6960
+
